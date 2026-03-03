@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journey Craft Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container fade">
+        <h2>JOURNEY CRAFT</h2>
+        <span>Explore More, Experience Life</span>
+
+        <div class="contact-form">
+        
+            <form id="login-form" class="active slide">
+                <h2>Login Form</h2>
+
+                <div class="input-box">
+                    <label>Username</label>
+                    <input type="text" id="username" placeholder="Username" required>
+                </div>
+
+                <div class="input-box">
+                    <label>Email</label>
+                    <input type="email" id="email" placeholder="Email" required>
+                </div>
+
+                <div class="input-box">
+                    <label>Password</label>
+                    <input type="password" id="password" placeholder="Password" required>
+                </div>
+
+                <div class="check-box">
+                    <input type="checkbox"> Remember Me
+                    <a href="#" id="forgotpassword" class="fogpass">Forget Password?</a>
+                </div>
+
+                <button class="login-btn" id="submit">Login</button>
+
+                <p class="signup">Don’t have an account?
+                    <a href="#" id="goSignup">Sign Up</a>
+                </p>
+
+                <div class="seperator">OR</div>
+
+                <button class="google-btn">
+                    <img src="google.png" width="25">
+                    Login with Google
+                </button>
+            </form>
+
+            
+            <form id="signupForm" class="slide">
+                <h2>Sign Up</h2>
+
+                <div class="input-box">
+                    <label>Email</label>
+                    <input type="email" id="newEmail" placeholder="Email" required>
+                </div>
+
+                <div class="input-box">
+                    <label>Password</label>
+                    <input type="password" id="newPass" placeholder="Password" required>
+                </div>
+
+                <button class="signup-btn">Signup</button>
+
+                <p class="login">Already have an account?
+                    <a href="#" id="goLogin">Login</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

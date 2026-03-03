@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-image: url("https://www.gtholidays.in/wp-content/uploads/2019/11/GT-Holidays-World-Map.png");
+    background-size: cover;
+}
+
+.container{
+    text-align:center;
+    animation: fadeIn 1s ease;
+}
+
+h2{
+    font-size:40px;
+    letter-spacing:2px;
+}
+
+span{
+    font-size:20px;
+    font-style: italic;
+}
+
+.contact-form{
+    margin-top:20px;
+}
+
+form{
+    display:none;
+    flex-direction:column;
+    width:350px;
+    padding:20px;
+    border-radius:10px;
+    background: linear-gradient(120deg,#0a6078,#328a56,#877d20);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    transform: translateY(30px);
+    opacity:0;
+    transition:.4s;
+}
+
+form.active{
+    display:flex;
+    opacity:1;
+    transform:translateY(0);
+}
+
+.input-box{
+    margin-top:20px;
+    text-align:left;
+}
+
+.input-box input{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+}
+
+.input-box input:hover{
+    background-color: #e8f0fe;
+}
+
+.login-btn, .signup-btn{
+    margin-top:15px;
+    padding:10px;
+    width:100%;
+    border:none;
+    background:#003cff;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.login-btn:hover , .signup-btn:hover{
+    background:#001fb8;
+    transform:scale(1.03);
+}
+
+.google-btn{
+    margin-top:15px;
+    padding:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:5px;
+    background:black;
+    color:white;
+    cursor:pointer;
+    gap:10px;
+    transition:.3s;
+}
+
+.google-btn:hover{
+    transform:scale(1.05);
+    background:#222;
+}
+
+.fogpass:hover{
+    color:yellow;
+}
+
+@keyframes fadeIn{
+    from{ opacity:0; }
+    to{ opacity:1; }
+}

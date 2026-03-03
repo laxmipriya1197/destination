@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maldives Spots</title>
+    <link rel="stylesheet" href="./maldives.css">
+</head>
+
+<body>
+
+    <div class="title">
+        <h2>EXPLORE MALDIVES PARADISE</h2>
+    </div>
+
+    <div class="content">
+
+       
+        <div class="spots-maldives" id="maldives">
+            <div class="title">
+                <h6>MALDIVES</h6>
+            </div>
+
+            <div class="list">
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/808/808469.png">
+                    Male Atoll
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/190/190535.png">
+                    Banana Reef (Diving)
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/869/869869.png">
+                    Vaadhoo Island (Glowing Beach)
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3179/3179068.png">
+                    Luxury Overwater Villas
+                </div>
+
+            </div>
+
+            <div class="book-btn">
+                <button onclick="openForm()">Book Now</button>
+            </div>
+        </div>
+
+      
+        <div class="booking" id="bookingForm">
+            <h3>Booking Form</h3>
+            <form>
+                <input type="text" placeholder="Full Name" required>
+                <input type="text" placeholder="City of residence" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="Phone Number" required>
+                <input type="text" placeholder="WhatsApp Number" required>
+                <input type="number" placeholder="Number of People" required>
+                <input type="date" required>
+
+                <button type="submit" onclick="confirmBooking()">Confirm Booking</button>
+                <button type="button" onclick="closeForm()">Cancel</button>
+            </form>
+        </div>
+
+    </div>
+
+    <script src="./maldives.js">
+       
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dubai Spots</title>
+<link rel="stylesheet" href="./dubai.css">
+</head>
+
+<body>
+
+    <div class="title">
+        <h2>UNCOVER HIDDEN GEMS</h2>
+    </div>
+
+    <div class="content">
+
+      
+        <div class="spots-dubai" id="dubai">
+            <div class="title">
+                <h6>DUBAI</h6>
+            </div>
+
+            <div class="list">
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/684/684908.png">
+                    Burj Khalifa
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/854/854878.png">
+                    Palm Jumeirah
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3179/3179068.png">
+                    Dubai Mall & Fountain
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png">
+                    Desert Safari
+                </div>
+            </div>
+
+            <div class="book-btn">
+                <button onclick="openForm()">Book Now</button>
+            </div>
+        </div>
+
+    
+        <div class="booking" id="bookingForm">
+            <h3>Booking Form</h3>
+            <form>
+                <input type="text" placeholder="Full Name" required>
+                <input type="text" placeholder="City of residence" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="Phone Number" required>
+                <input type="text" placeholder="WhatsApp Number" required>
+                <input type="number" placeholder="Number of People" required>
+                <input type="date" required>
+                <button type="submit" onclick="confirmBooking()">Confirm Booking</button>
+                <button type="button" onclick="closeForm()">Cancel</button>
+            </form>
+        </div>
+
+    </div>
+
+    <script src="./dubai.js">
+      
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Vietnam</title>
+
+    <link rel="stylesheet" href="./vietnam.css">
+</head>
+
+<body>
+
+    <div class="title">
+        <h2>EXPLORE VIETNAM WONDERS</h2>
+    </div>
+
+    <div class="content">
+
+       
+        <div class="spots-vietnam" id="vietnam">
+
+            <div class="title">
+                <h6>VIETNAM</h6>
+            </div>
+
+            <div class="list">
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/854/854878.png">
+                    Ha Long Bay
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1077/1077995.png">
+                    Hoi An Ancient Town
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/201/201623.png">
+                    Ho Chi Minh City
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2628/2628913.png">
+                    Sapa Mountain Views
+                </div>
+
+            </div>
+
+            <div class="book-btn">
+                <button onclick="openForm()">Book Now</button>
+            </div>
+        </div>
+
+        <div class="booking" id="bookingForm">
+            <h3>Booking Form</h3>
+            <form>
+                <input type="text" placeholder="Full Name" required>
+                <input type="text" placeholder="City of Residence" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="Phone Number" required>
+                <input type="text" placeholder="WhatsApp Number" required>
+                <input type="number" placeholder="Number of People" required>
+                <input type="date" required>
+
+                <button type="submit" onclick="confirmBooking()">Confirm Booking</button>
+                <button type="button" onclick="closeForm()">Cancel</button>
+            </form>
+        </div>
+
+    </div>
+
+    <script src="./vietnam.js">
+        
+    </script>
+
+</body>
+
+</html>

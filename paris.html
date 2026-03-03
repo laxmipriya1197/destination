@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Paris</title>
+    <link rel="stylesheet" href="./paris.css">
+
+   
+</head>
+
+<body>
+    <div class="title">
+        <h2>EXPLORE PARIS WONDERS</h2>
+    </div>
+
+    <div class="content">
+
+      
+        <div class="spots-paris" id="paris">
+            <div class="title">
+                <h6>PARIS</h6>
+            </div>
+
+            <div class="list">
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3600/3600912.png">
+                    Eiffel Tower
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3171/3171044.png">
+                    Louvre Museum
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/684/684908.png">
+                    Notre-Dame Cathedral
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/854/854878.png">
+                    Seine River Cruise
+                </div>
+
+            </div>
+
+            <div class="book-btn">
+                <button onclick="openForm()">Book Now</button>
+            </div>
+        </div>
+
+        <div class="booking" id="bookingForm">
+            <h3>Booking Form</h3>
+            <form>
+                <input type="text" placeholder="Full Name" required>
+                <input type="text" placeholder="City of Residence" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="Phone Number" required>
+                <input type="text" placeholder="WhatsApp Number" required>
+                <input type="number" placeholder="Number of People" required>
+                <input type="date" required>
+
+                <button type="submit" onclick="confirmBooking()">Confirm Booking</button>
+                <button type="button" onclick="closeForm()">Cancel</button>
+            </form>
+        </div>
+
+    </div>
+
+    <script src="./paris.js">
+        
+    </script>
+
+</body>
+
+</html>

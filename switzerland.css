@@ -1,0 +1,167 @@
+ * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            width: 100%;
+            background: linear-gradient(90deg, #2a7b9b 0%, #57c785 50%, #edde53 100%);
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+       
+        .title h2 {
+            font-size: 36px;
+            font-weight: bold;
+            background: linear-gradient(90deg, #003049, #669bbc);
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        
+        .content {
+            width: 95%;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+     
+        .spots-switzerland {
+            width: 420px;
+            height: 99%;
+            background-color: white;
+            border-radius: 18px;
+            box-shadow: 6px 6px 20px rgba(0, 0, 0, 0.25);
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 25px;
+            transition: 0.4s ease;
+
+            background-image: url('https://images.unsplash.com/photo-1508261305434-d73606b90da4?q=60&w=1000');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .spots-switzerland::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.45);
+            border-radius: 18px;
+        }
+
+        .spots-switzerland > * {
+            position: relative;
+            z-index: 2;
+        }
+
+        .spots-switzerland:hover {
+            transform: scale(1.05);
+            box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.45);
+        }
+
+       
+        .spots-switzerland .title h6 {
+            font-size: 28px;
+            color: #ffffff;
+            font-weight: bold;
+        }
+
+        
+        .list {
+            width: 95%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .list-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            width: 90%;
+            background: rgba(255, 255, 255, 0.85);
+            padding: 12px 18px;
+            border-radius: 12px;
+            font-size: 19px;
+            font-weight: bold;
+            transition: 0.3s ease;
+        }
+
+        .list-item img {
+            width: 30px;
+        }
+
+        .list-item:hover {
+            transform: translateX(8px);
+            background: rgba(255, 255, 255, 1);
+        }
+
+   
+        .booking {
+            width: 420px;
+            background: #ffffff;
+            padding: 22px;
+            border-radius: 18px;
+            box-shadow: 6px 6px 20px rgba(0, 0, 0, 0.25);
+            display: none;
+            animation: slide 0.5s ease forwards;
+        }
+
+        @keyframes slide {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        input {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+     
+        .book-btn button,
+        button {
+            padding: 12px;
+            font-size: 18px;
+            background: #ff6b6b;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .book-btn button:hover,
+        button:hover {
+            transform: scale(1.1);
+            background: #c9184a;
+        }

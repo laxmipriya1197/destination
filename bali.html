@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bali Spots</title>
+<link rel="stylesheet" href="./bali.css">
+
+</head>
+
+<body>
+
+<div class="title">
+    <h2>UNCOVER HIDDEN GEMS</h2>
+</div>
+
+<div class="content">
+
+   
+    <div class="spots-bali" id="bali">
+        <div class="title">
+            <h6>BALI</h6>
+        </div>
+
+        <div class="list">
+            <div class="list-item">
+                <img src="https://cdn-icons-png.flaticon.com/512/3448/3448609.png">
+                Uluwatu Temple
+            </div>
+
+            <div class="list-item">
+                <img src="https://cdn-icons-png.flaticon.com/512/684/684908.png">
+                Tanah Lot
+            </div>
+
+            <div class="list-item">
+                <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png">
+                Ubud Monkey Forest
+            </div>
+
+            <div class="list-item">
+                <img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png">
+                Mount Batur
+            </div>
+        </div>
+
+        <div class="book-btn">
+            <button onclick="openForm()">Book Now</button>
+        </div>
+    </div>
+
+   
+    <div class="booking" id="bookingForm">
+        <h3>Booking Form</h3>
+        <form>
+            <input type="text" placeholder="Full Name" required>
+            <input type="text" placeholder="City of residence" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="text" placeholder="Phone Number" required>
+            <input type="text" placeholder="WhatsApp Number" required>
+            <input type="number" placeholder="Number of People" required>
+            <input type="date" required>
+            <button type="submit" onclick="confirmBooking()">Confirm Booking</button>
+            <button type="button" onclick="closeForm()">Cancel</button>
+        </form>
+    </div>
+
+</div>
+
+<script src="./bali.js"></script>
+
+
+
+</body>
+</html>

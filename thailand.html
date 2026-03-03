@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Thailand</title>
+    <link rel="stylesheet" href="./thailand.css">
+
+</head>
+
+<body>
+
+    <div class="title">
+        <h2>EXPLORE THAILAND WONDERS</h2>
+    </div>
+
+    <div class="content">
+
+        <!-- THAILAND CARD -->
+        <div class="spots-thailand" id="thailand">
+
+            <div class="title">
+                <h6>THAILAND</h6>
+            </div>
+
+            <div class="list">
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3179/3179068.png">
+                    Bangkok Grand Palace
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/854/854878.png">
+                    Phuket Beaches
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/201/201623.png">
+                    Phi Phi Islands
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/854/854929.png">
+                    Chiang Mai Temples
+                </div>
+
+            </div>
+
+            <div class="book-btn">
+                <button onclick="openForm()">Book Now</button>
+            </div>
+        </div>
+
+        <!-- BOOKING FORM -->
+        <div class="booking" id="bookingForm">
+            <h3>Booking Form</h3>
+            <form>
+                <input type="text" placeholder="Full Name" required>
+                <input type="text" placeholder="City of Residence" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="Phone Number" required>
+                <input type="text" placeholder="WhatsApp Number" required>
+                <input type="number" placeholder="Number of People" required>
+                <input type="date" required>
+
+                <button type="submit" onclick="confirmBooking()">Confirm Booking</button>
+                <button type="button" onclick="closeForm()">Cancel</button>
+            </form>
+        </div>
+
+    </div>
+
+    <script src="./thailand.js">
+      
+    </script>
+
+</body>
+
+</html>

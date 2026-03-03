@@ -1,0 +1,177 @@
+ * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            width: 100%;
+            background: linear-gradient(90deg, #ffd9d9 0%, #fff3ea 50%, #ffe3c6 100%);
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+    
+        .title h2 {
+            font-size: 34px;
+            font-weight: bold;
+            background: linear-gradient(90deg, #ff5733, #d400ff);
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        .content {
+            width: 95%;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+      
+        .spots-dubai {
+            width: 420px;
+            height: 99%;
+            background-color: white;
+            border-radius: 18px;
+            box-shadow: 6px 6px 20px rgba(0, 0, 0, 0.25);
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 25px;
+            transition: 0.4s ease;
+           background-image: url('https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=900&q=60');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+      
+        .spots-dubai::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.45);
+            border-radius: 18px;
+        }
+
+        .spots-dubai>* {
+            position: relative;
+            z-index: 2;
+        }
+
+        .spots-dubai:hover {
+            transform: scale(1.05);
+            box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.45);
+        }
+
+        .spots-dubai .title h6 {
+            font-size: 28px;
+            color: #ffffff;
+            font-weight: bold;
+        }
+
+        .list {
+            width: 95%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .list-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            width: 90%;
+            background: rgba(255, 255, 255, 0.85);
+            padding: 12px 18px;
+            border-radius: 12px;
+            font-size: 19px;
+            font-weight: bold;
+            transition: 0.3s ease;
+        }
+
+        .list-item img {
+            width: 30px;
+        }
+
+        .list-item:hover {
+            transform: translateX(8px);
+            background: rgba(255, 255, 255, 1);
+        }
+
+    
+        .book-btn button {
+            padding: 12px 40px;
+            font-size: 18px;
+            border-radius: 8px;
+            background: #ff5733;
+            color: white;
+            cursor: pointer;
+            border: none;
+            margin-top: 5px;
+            transition: 0.3s ease;
+        }
+
+        .book-btn button:hover {
+            transform: scale(1.1);
+            background: #d64525;
+        }
+
+       
+        .booking {
+            width: 420px;
+            background: #ffffff;
+            padding: 22px;
+            border-radius: 18px;
+            box-shadow: 6px 6px 20px rgba(0, 0, 0, 0.25);
+            display: none;
+            animation: slide 0.5s ease forwards;
+        }
+
+        @keyframes slide {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        input {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            padding: 10px;
+            background: #ff5733;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #d64525;
+        }

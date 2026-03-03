@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Turkey</title>
+
+ <link rel="stylesheet" href="./turkey.css">
+       
+</head>
+
+<body>
+
+    <div class="title">
+        <h2>EXPLORE TURKEY WONDERS</h2>
+    </div>
+
+    <div class="content">
+
+        <div class="spots-turkey" id="turkey">
+
+            <div class="title">
+                <h6>TURKEY</h6>
+            </div>
+
+            <div class="list">
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/684/684908.png">
+                    Hagia Sophia (Istanbul)
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/565/565654.png">
+                    Blue Mosque
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/4248/4248443.png">
+                    Pamukkale
+                </div>
+
+                <div class="list-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1055/1055646.png">
+                    Grand Bazaar
+                </div>
+
+            </div>
+
+            <div class="book-btn">
+                <button onclick="openForm()">Book Now</button>
+            </div>
+        </div>
+
+        <div class="booking" id="bookingForm">
+            <h3>Booking Form</h3>
+            <form>
+                <input type="text" placeholder="Full Name" required>
+                <input type="text" placeholder="City of Residence" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="Phone Number" required>
+                <input type="text" placeholder="WhatsApp Number" required>
+                <input type="number" placeholder="Number of People" required>
+                <input type="date" required>
+
+                <button type="submit" onclick="confirmBooking()">Confirm Booking</button>
+                <button type="button" onclick="closeForm()">Cancel</button>
+            </form>
+        </div>
+
+    </div>
+
+    <script src="./turkey.js">
+       
+    </script>
+
+</body>
+
+</html>

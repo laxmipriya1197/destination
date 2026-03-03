@@ -1,0 +1,138 @@
+* {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      width: 100%;
+      background: linear-gradient(90deg, rgb(255, 220, 220) 0%,rgb(255, 242, 235) 50%, rgb(255, 232, 205)
+ 100%);
+      font-family: Arial, sans-serif;
+    }
+
+    .title {
+      height: 15%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .title h1 {
+      color: black;
+      font-size: 28px;
+    }
+
+    .search {
+      height: 10%;
+      /* border: 1px solid; */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .search input {
+      height: 40px;
+      width: 250px;
+      padding: 10px;
+      border: 1px solid rgba(87, 199, 133, 1);
+      outline: none;
+    }
+
+    .search button {
+      height: 40px;
+      width: 100px;
+      border: 1px solid blue;
+      background-color: blue;
+      color: white;
+      cursor: pointer;
+    }
+
+    .sortby {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .sortby label {
+      font-weight: bold;
+    }
+
+    .sortby select {
+      height: 40px;
+      width: 200px;
+      outline: none;
+    }
+
+    #destination {
+      width: 90%;
+      margin: 20px auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+   .displayPlaces {
+  flex-basis: 30%;
+  background-color: aliceblue;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  overflow: hidden;
+  box-shadow: 1px 2px 5px gray;
+  position: relative;
+  transition: transform .3s ease;
+}
+
+.displayPlaces:hover {
+  transform: scale(1.03);
+}
+
+
+.displayPlaces img {
+  width: 100%;
+  height: 180px;
+  border-radius: 10px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.displayPlaces:hover img {
+  transform: scale(1.1);
+}
+
+.hidden-info {
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: all .5s ease;
+}
+
+
+.displayPlaces:hover .hidden-info {
+  opacity: 1;
+  max-height: 200px;
+}
+
+
+.displayPlaces h2 {
+  margin: 10px;
+}
+
+
+.displayPlaces button {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.displayPlaces button:hover {
+  background-color: green;
+}
